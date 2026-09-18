@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mobopinions/survey-light",
+  "description": "Build, target, launch and analyse consumer surveys from your AI assistant (Survey Light, 71 tools).",
+  "repository": {
+    "url": "https://github.com/menaker/mobopinions-survey-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://surveys.mobopinions.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://surveys.mobopinions.com/light-api/mcp"
+    }
+  ]
+}
