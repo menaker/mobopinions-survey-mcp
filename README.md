@@ -1,5 +1,7 @@
 # MobOpinions Survey Light — MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-menaker-mobopinions-survey-mcp-4f57a252/badge.svg)](https://www.tensorblock.co/mcp/servers/github-menaker-mobopinions-survey-mcp-4f57a252)
+
 **Run consumer surveys from your AI assistant.** Every action in [Survey Light](https://surveys.mobopinions.com) (MobOpinions' self-service survey platform) is exposed as a [Model Context Protocol](https://modelcontextprotocol.io) tool, so Claude, ChatGPT, Cursor, VS Code or any MCP client can create a survey, write the questions, target a real consumer audience through the MobOpinions panel network, launch it and read the results — inside your own MobOpinions workspace.
 
 Registry name: `com.mobopinions/survey-light` · Remote server (no install) · License: MIT
